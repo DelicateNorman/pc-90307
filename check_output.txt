@@ -1,0 +1,7 @@
+Branching vs multiplicities, total dimensions: 1966 shapes
+r=0.42  C=0.097035152  K=0.097035152  pair=0.063632902
+r=0.60  C=0.223143551  K=0.223143551  pair=0.143100844
+r=0.90  C=0.830365603  K=0.722134717  pair=0.471722552
+Balanced diagram constants: d=2..5, all 14 residues, two scales
+All 6 tetrahedral merges strict, commuting equality, 36 measured coefficients
+Simplex examples d=3,4: equal determinants, 128 flag checks

@@ -1,0 +1,9 @@
+m=5 r=0.42 n=1 direct=0.1160000 blocks=0.1160000
+m=5 r=0.42 n=2 direct=0.0916400 blocks=0.0916400
+m=5 r=0.42 n=3 direct=0.0730102 blocks=0.0730102
+m=4 r=0.60 n=1 direct=0.1000000 blocks=0.1000000
+m=4 r=0.60 n=2 direct=0.0700000 blocks=0.0700000
+m=4 r=0.60 n=3 direct=0.0455385 blocks=0.0455385
+m=4 r=0.90 n=1 direct=0.0250000 blocks=0.0250000
+m=4 r=0.90 n=2 direct=0.0137500 blocks=0.0137500
+m=4 r=0.90 n=3 direct=0.0030603 blocks=0.0030603
